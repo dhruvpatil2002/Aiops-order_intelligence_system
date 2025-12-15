@@ -1,0 +1,9 @@
+2025-12-15 10:09:17,629 | INFO | Order ORD002 | Approve | fulfill=80 backorder=0 | Fulfilled from stock (180) within remaining capacity (200).
+2025-12-15 10:09:17,630 | INFO | Order ORD001 | Approve | fulfill=120 backorder=0 | Fulfilled from stock (140) within remaining capacity (120).
+2025-12-15 10:09:17,631 | INFO | Order ORD004 | Split | fulfill=20 backorder=40 | Fulfilled 20 now (stock 20, capacity 200); backorder 40.
+2025-12-15 10:09:17,631 | INFO | Order ORD003 | Split | fulfill=180 backorder=120 | Fulfilled 180 now (stock 250, capacity 180); backorder 120.
+2025-12-15 10:09:17,631 | INFO | Order ORD007 | Split | fulfill=70 backorder=20 | Fulfilled 70 now (stock 70, capacity 200); backorder 20.
+2025-12-15 10:09:17,633 | INFO | Order ORD005 | Split | fulfill=100 backorder=50 | Fulfilled 100 now (stock 100, capacity 130); backorder 50.
+2025-12-15 10:09:17,634 | INFO | Order ORD006 | Split | fulfill=30 backorder=170 | Fulfilled 30 now (stock 100, capacity 30); backorder 170.
+2025-12-15 10:09:17,695 | INFO | Wrote outputs: out\order_decisions.json, out\order_decisions.csv, out\order_dashboard.html
+2025-12-15 10:09:17,696 | INFO | Done. Processed 7 orders.

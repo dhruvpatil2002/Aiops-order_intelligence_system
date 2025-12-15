@@ -1,0 +1,93 @@
+[
+  {
+    "OrderID": "ORD002",
+    "ProductCode": "K1005",
+    "Quantity": 80,
+    "OrderDate": "2025-01-02",
+    "Priority": "Urgent",
+    "Decision": "Approve",
+    "FulfillNow": 80,
+    "Backorder": 0,
+    "StockShortageFlag": false,
+    "CapacityOverloadFlag": false,
+    "Reason": "Fulfilled from stock (180) within remaining capacity (200)."
+  },
+  {
+    "OrderID": "ORD001",
+    "ProductCode": "K1001",
+    "Quantity": 120,
+    "OrderDate": "2025-01-02",
+    "Priority": "Normal",
+    "Decision": "Approve",
+    "FulfillNow": 120,
+    "Backorder": 0,
+    "StockShortageFlag": false,
+    "CapacityOverloadFlag": false,
+    "Reason": "Fulfilled from stock (140) within remaining capacity (120)."
+  },
+  {
+    "OrderID": "ORD004",
+    "ProductCode": "K1001",
+    "Quantity": 60,
+    "OrderDate": "2025-01-03",
+    "Priority": "Urgent",
+    "Decision": "Split",
+    "FulfillNow": 20,
+    "Backorder": 40,
+    "StockShortageFlag": true,
+    "CapacityOverloadFlag": false,
+    "Reason": "Fulfilled 20 now (stock 20, capacity 200); backorder 40."
+  },
+  {
+    "OrderID": "ORD003",
+    "ProductCode": "K1010",
+    "Quantity": 300,
+    "OrderDate": "2025-01-03",
+    "Priority": "Normal",
+    "Decision": "Split",
+    "FulfillNow": 180,
+    "Backorder": 120,
+    "StockShortageFlag": true,
+    "CapacityOverloadFlag": true,
+    "Reason": "Fulfilled 180 now (stock 250, capacity 180); backorder 120."
+  },
+  {
+    "OrderID": "ORD007",
+    "ProductCode": "K1010",
+    "Quantity": 90,
+    "OrderDate": "2025-01-04",
+    "Priority": "Urgent",
+    "Decision": "Split",
+    "FulfillNow": 70,
+    "Backorder": 20,
+    "StockShortageFlag": true,
+    "CapacityOverloadFlag": false,
+    "Reason": "Fulfilled 70 now (stock 70, capacity 200); backorder 20."
+  },
+  {
+    "OrderID": "ORD005",
+    "ProductCode": "K1022",
+    "Quantity": 150,
+    "OrderDate": "2025-01-04",
+    "Priority": "Normal",
+    "Decision": "Split",
+    "FulfillNow": 100,
+    "Backorder": 50,
+    "StockShortageFlag": true,
+    "CapacityOverloadFlag": true,
+    "Reason": "Fulfilled 100 now (stock 100, capacity 130); backorder 50."
+  },
+  {
+    "OrderID": "ORD006",
+    "ProductCode": "K1005",
+    "Quantity": 200,
+    "OrderDate": "2025-01-04",
+    "Priority": "Normal",
+    "Decision": "Split",
+    "FulfillNow": 30,
+    "Backorder": 170,
+    "StockShortageFlag": true,
+    "CapacityOverloadFlag": true,
+    "Reason": "Fulfilled 30 now (stock 100, capacity 30); backorder 170."
+  }
+]
